@@ -2,7 +2,7 @@
   
 ## Experiences
 
-<details><summary><strong>주식회사 블루스톤커넥트</strong> 2026.10.01 ~ 재직중 <!-- period:2026-10-01 -->(1개월차)<!-- /period --> </summary>
+<details><summary><strong>주식회사 블루스톤커넥트</strong> 2026.10.01 ~ 재직중 <!-- period:2026-10-01 -->(2개월차)<!-- /period --> </summary>
   
 - **CCP 2팀 개발팀장 / 과장**   
     - B2C 커머스 콘텐츠 플랫폼 기술 개발, 유지 보수
